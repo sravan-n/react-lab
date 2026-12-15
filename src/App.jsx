@@ -1,3 +1,5 @@
+import React from "react";
+
 import "./App.css";
 import SimpleCounter from "./SimpleCounter";
 import InputComponent from "./InputComponent";
@@ -10,7 +12,7 @@ import CounterContextProvider from "./Counter/CounterContextProvider";
 
 function App() {
   return (
-    <>
+    <div style={{ padding: "20px" }}>
       <SimpleCounter />
       <InputComponent />
       <Form />
@@ -24,7 +26,7 @@ function App() {
       <CounterContextProvider>
         <Counter />
       </CounterContextProvider>
-    </>
+    </div>
   );
 }
 
