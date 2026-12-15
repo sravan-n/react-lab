@@ -1,6 +1,6 @@
 import React from "react";
 
-function Counter() {
+export default function SimpleCounter() {
   const [counter, setCounter] = React.useState(0);
   const increase = () => setCounter(counter + 1);
 
@@ -20,5 +20,3 @@ function Counter() {
     </>
   );
 }
-
-export default Counter;

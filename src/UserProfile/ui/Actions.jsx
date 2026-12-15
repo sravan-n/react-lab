@@ -5,8 +5,7 @@ export default function Actions() {
   const btnStyle = {
     padding: "5px",
     margin: "5px",
-    backgroundColor: "#57B9FF",
-    hoover: "#90D5FF",
+    backgroundColor: "#57B9FF"
   };
 
   const { setForm, setSubmit } = React.useContext(ProfileContext);
