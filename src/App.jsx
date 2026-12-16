@@ -30,9 +30,6 @@ function App() {
           Counter - useReducer
         </Link>
       </div>
-      {/*
-      <InputComponent />
-       */}
 
       <Routes>
         <Route
